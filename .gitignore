@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.egg-info/
+*.pyc
+# 生成的小说是产物，不进框架仓库
+examples/
+# 用户级配置（含 API key）绝不入库
+*.local.yaml

@@ -1,0 +1,22 @@
+[project]
+name = "novelist"
+version = "0.1.0"
+description = "AI 长篇小说写作框架：故事圣经 + 分层管线 + 质量门"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+novelist = "novelist.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["novelist"]
+
+[tool.setuptools.package-data]
+novelist = ["prompts/*.md", "assets/*.md"]
